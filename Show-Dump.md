@@ -1,0 +1,14 @@
+Click **EDIT/ANALYZE DUMP FILE** to open a dump (`.mfd` MWT dump, MCT or Flipper format).
+
+![Dump window](https://raw.githubusercontent.com/wiki/xavave/Mifare-Windows-Tool-releases/images/dump-window.png)
+
+Sector trailers are colored: Key A, access conditions (ACs) and Key B. The UID / manufacturer block is shown in purple. **Tag Size** (Mini, 1K, 2K, 4K, NTag213/215/216) sets the dump layout. **Keys from this dump** lists the keys found in the dump.
+
+Buttons:
+
+- **Save Dump**: save the dump under another name.
+- **Save Keys**: save the keys of this dump in a new key file.
+- **Append Keys**: add the keys of this dump to an existing key file.
+- **ASCII**: show the data as ASCII.
+- **Edit Dump**: edit the dump in the hex editor.
+- **Close**

@@ -1,0 +1,13 @@
+images/main-window.png : Main window / Fenêtre principale
+images/read-tag-keys.png : READ TAG → "Decrypt tag" window (key files selection)
+images/read-tag-advanced.png : "Decrypt tag" window with Advanced (hardnested) options visible
+images/write-tag-format.png : WRITE TAG → "Write Tag" window, Factory Format selected
+images/write-tag-clone.png : WRITE TAG → "Write Tag" window, Write Dump (Clone) with options
+images/key-files.png : EDIT/ADD KEY FILE → "Key Files" window
+images/edit-key-file.png : "Edit Key File" window with a key file open
+images/dump-window.png : EDIT/ANALYZE DUMP FILE → Dump window with a dump open
+images/compare-dumps.png : Dump window comparing Dump A and Dump B
+images/tools-options.png : TOOLS / OPTIONS window
+images/convert-dump.png : "Dump conversion" window
+images/change-uid.png : "Set new tag UID" window
+images/info.png : HELP/INFO window
