@@ -8,8 +8,8 @@
 
 ![Main window](https://raw.githubusercontent.com/wiki/xavave/Mifare-Windows-Tool-releases/images/main-window.png)
 
-- The right panel shows the output of the NFC tools (reader detected, tag UID, ATQA / SAK, decoding progress). The title bar shows the UID of the last tag detected.
-- **Enable Periodic Tag AutoScan**: checks every 3 seconds if a new tag is on the reader.
+- The right panel shows the log: tag detection, output of the NFC tools (decoding, writing...). The title bar shows the UID of the tag on the reader, "No tag" or "No reader".
+- **Automatic tag detection** (on by default): MWT listens to the reader events (Windows PC/SC, no polling). When a tag is placed, its UID is read at once and its type (MIFARE Classic 1K / 4K, Ultralight / NTAG...) is shown in the log; removing the tag and unplugging / plugging the reader are detected too. Detection is paused while a tag is being read or written.
 - **Easy mode**: reuses the existing dump of a tag when one is found instead of decoding it again.
 - The yellow button under the log pauses / resumes its refresh. **Abort** stops the running task.
 

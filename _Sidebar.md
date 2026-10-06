@@ -1,4 +1,4 @@
-| [![en-US](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/us.png)](Home) | [![fr-FR](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/fr.png)](Home-fr-FR) |
+| [![English](https://raw.githubusercontent.com/wiki/xavave/Mifare-Windows-Tool-releases/images/flag-en.png) English](Home) | [![Français](https://raw.githubusercontent.com/wiki/xavave/Mifare-Windows-Tool-releases/images/flag-fr.png) Français](Home-fr-FR) |
 | --- | --- |
 
 ***

@@ -8,8 +8,8 @@
 
 ![Fenêtre principale](https://raw.githubusercontent.com/wiki/xavave/Mifare-Windows-Tool-releases/images/main-window-fr.png)
 
-- La partie droite affiche la sortie des outils NFC (lecteur détecté, UID du badge, ATQA / SAK, progression du décodage). La barre de titre affiche l'UID du dernier badge détecté.
-- **Activer la détection périodique de badge** : vérifie toutes les 3 secondes si un nouveau badge est posé sur le lecteur.
+- La partie droite affiche le journal : détection des badges, sortie des outils NFC (décodage, écriture...). La barre de titre affiche l'UID du badge posé sur le lecteur, « Aucun badge » ou « Aucun lecteur ».
+- **Détection automatique du badge** (activée par défaut) : MWT écoute les événements du lecteur (PC/SC Windows, sans interrogation périodique). Quand un badge est posé, son UID est lu aussitôt et son type (MIFARE Classic 1K / 4K, Ultralight / NTAG...) s'affiche dans le journal ; le retrait du badge et le débranchement / rebranchement du lecteur sont aussi détectés. La détection est suspendue pendant la lecture ou l'écriture d'un badge.
 - **Mode simplifié** : réutilise le dump existant d'un badge s'il est trouvé, au lieu de le décoder à nouveau.
 - **Stopper le rafraîchissement des infos** / **Arrêter** : fige l'affichage du journal ou arrête la tâche en cours.
 

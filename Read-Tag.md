@@ -10,4 +10,4 @@ Click **Start decode & Read tag**. The known keys are tried first, then mfoc (ne
 
 ![Reading a tag](https://raw.githubusercontent.com/wiki/xavave/Mifare-Windows-Tool-releases/images/read-tag-progress.png)
 
-When the tag is decoded, its dump is saved in the dumps folder with the UID in the file name, e.g. `Dump_9A00D612.mfd`. It can then be opened with [Edit / Analyze Dump File](Show-Dump).
+When the tag is decoded, its dump is saved in the dumps folder with the UID in the file name, e.g. `Dump_9A00D612.mfd`. It can then be opened with [Edit Dump File](Show-Dump).
