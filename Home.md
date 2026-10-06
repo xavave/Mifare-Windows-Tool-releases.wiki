@@ -28,7 +28,8 @@
 
 ![Info](https://raw.githubusercontent.com/wiki/xavave/Mifare-Windows-Tool-releases/images/info.png)
 
-MWT is free. If it is useful to you, you can support it with the **Donate** button (PayPal).
+MWT is free. If it is useful to you, you can support it! 
+ [![Donate](https://img.shields.io/badge/Donate-PayPal-blue.svg?logo=paypal)](https://www.paypal.com/donate/?hosted_button_id=V5ZP47AVFHRVY)
 
 ## Credits
 
