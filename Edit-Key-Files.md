@@ -1,4 +1,4 @@
-Click **EDIT/ADD KEY FILE** to open the key files manager:
+Click **EDIT KEY FILES** to open the key files manager:
 
 ![Key files](https://raw.githubusercontent.com/wiki/xavave/Mifare-Windows-Tool-releases/images/key-files.png)
 

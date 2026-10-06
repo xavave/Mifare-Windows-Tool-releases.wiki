@@ -1,4 +1,4 @@
-Click **EDIT/ANALYZE DUMP FILE** to open a dump (`.mfd` MWT dump, MCT or Flipper format).
+Click **EDIT DUMP FILE** to open a dump (`.mfd` MWT dump, MCT or Flipper format).
 
 ![Dump window](https://raw.githubusercontent.com/wiki/xavave/Mifare-Windows-Tool-releases/images/dump-window.png)
 
@@ -9,6 +9,6 @@ Buttons:
 - **Save Dump**: save the dump under another name.
 - **Save Keys**: save the keys of this dump in a new key file.
 - **Append Keys**: add the keys of this dump to an existing key file.
-- **ASCII**: show the data as ASCII.
+- **ASCII** / **Hex**: switch the data view between ASCII and hexadecimal.
 - **Edit Dump**: edit the dump in the hex editor.
 - **Close**

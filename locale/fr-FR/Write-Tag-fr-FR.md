@@ -6,15 +6,15 @@ Si MWT ne connaît pas encore le badge, il demande d'abord de le lire et de le d
 
 Remet tous les secteurs à l'état d'usine (données vides, clés par défaut `FFFFFFFFFFFF`, conditions d'accès par défaut).
 
-![Formatage usine](https://raw.githubusercontent.com/wiki/xavave/Mifare-Windows-Tool-releases/images/write-tag-format.png)
+![Formatage usine](https://raw.githubusercontent.com/wiki/xavave/Mifare-Windows-Tool-releases/images/write-tag-format-fr.png)
 
 ## Dupliquer un badge
 
-![Ecrire le dump (dupliquer)](https://raw.githubusercontent.com/wiki/xavave/Mifare-Windows-Tool-releases/images/write-tag-clone.png)
+![Ecrire le dump (dupliquer)](https://raw.githubusercontent.com/wiki/xavave/Mifare-Windows-Tool-releases/images/write-tag-clone-fr.png)
 
-1. **Fichier dump source** : le dump à écrire sur le badge.
+1. **Fichier dump source** (bouton dossier) : le dump à écrire sur le badge.
 2. **Fichier dump du badge cible** : le dump du badge cible (rempli automatiquement après sa lecture), pour connaître ses clés.
-3. Choisissez les options puis cliquez sur **Start cloning**.
+3. Choisissez les options puis cliquez sur **Lancer la duplication**.
 
 Options :
 

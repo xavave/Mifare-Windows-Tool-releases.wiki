@@ -10,8 +10,8 @@
 
 - La partie droite affiche la sortie des outils NFC (lecteur détecté, UID du badge, ATQA / SAK, progression du décodage). La barre de titre affiche l'UID du dernier badge détecté.
 - **Activer la détection périodique de badge** : vérifie toutes les 3 secondes si un nouveau badge est posé sur le lecteur.
-- **Easy mode** : réutilise le dump existant d'un badge s'il est trouvé, au lieu de le décoder à nouveau.
-- **Stopper le rafraîchissement des infos** / **Abort** : fige l'affichage du journal ou arrête la tâche en cours.
+- **Mode simplifié** : réutilise le dump existant d'un badge s'il est trouvé, au lieu de le décoder à nouveau.
+- **Stopper le rafraîchissement des infos** / **Arrêter** : fige l'affichage du journal ou arrête la tâche en cours.
 
 ## Fonctionnalités
 

@@ -20,7 +20,7 @@
   - [Factory Format](Write-Tag#factory-format)
   - [Clone Tag](Write-Tag#clone-tag)
 - [Edit Key Files](Edit-Key-Files)
-- [Edit / Analyze Dump File](Show-Dump)
+- [Edit Dump File](Show-Dump)
 - [Tools / Options](Tools-Options): language, compare dumps, dump conversion, change UID
 - [LibUsbK driver (upgrading from MWT 1.x)](LibUsbK-Driver)
 
