@@ -1,6 +1,6 @@
 ![MWT](https://raw.githubusercontent.com/wiki/xavave/Mifare-Windows-Tool-releases/images/mwt-logo.png)
 
-**Mifare Windows Tool (MWT)** reads, decodes, clones and edits MIFARE Classic tags on Windows with a PC/SC NFC reader (tested with ACS ACR122U).
+**Mifare Windows Tool (MWT)** reads, decodes, clones and edits MIFARE Classic tags on Windows with a PC/SC NFC reader (tested with ACS ACR122U) or PN532 UART reader
 
 **Download:** [latest release](https://github.com/xavave/Mifare-Windows-Tool-releases/releases/latest)
 
