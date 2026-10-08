@@ -1,6 +1,6 @@
 ![MWT](https://raw.githubusercontent.com/wiki/xavave/Mifare-Windows-Tool-releases/images/mwt-logo.png)
 
-**Mifare Windows Tool (MWT)** permet de lire, décoder, dupliquer et éditer des badges MIFARE Classic sous Windows avec un lecteur NFC PC/SC (testé avec l'ACS ACR122U).
+**Mifare Windows Tool (MWT)** permet de lire, décoder, dupliquer et éditer des badges MIFARE Classic sous Windows avec un lecteur NFC PC/SC (testé avec l'ACS ACR122U), ou lecteur PN532 UART
 
 **Téléchargement :** [dernière version](https://github.com/xavave/Mifare-Windows-Tool-releases/releases/latest)
 
